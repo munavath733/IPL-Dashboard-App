@@ -1,0 +1,39 @@
+/* Write your CSS here */
+.home-container {
+  background-color: #1e293b;
+  min-height: 100vh;
+  padding: 20px;
+  color: white;
+  font-family: 'Bree Serif', serif;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.ipl-logo {
+  width: 40px;
+  height: 40px;
+}
+
+.ipl-title {
+  font-size: 28px;
+}
+
+.teams-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  list-style-type: none;
+  padding: 0;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+}

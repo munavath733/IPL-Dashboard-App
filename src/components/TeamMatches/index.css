@@ -1,0 +1,35 @@
+/* Write your CSS here */
+.team-matches-bg {
+  background-color: #1e293b;
+  color: white;
+  min-height: 100vh;
+  font-family: 'Bree Serif', serif;
+  padding: 20px;
+}
+
+.team-banner {
+  width: 100%;
+  max-height: 250px;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.latest-matches-heading {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.recent-matches-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  list-style-type: none;
+  padding: 0;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+}

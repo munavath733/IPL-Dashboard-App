@@ -1,0 +1,14 @@
+/* Write your CSS here */
+.not-found-container {
+  background-color: #1e293b;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Bree Serif', serif;
+}
+
+.not-found-text {
+  font-size: 32px;
+}

@@ -1,0 +1,37 @@
+/* Write your CSS here */
+.team-card {
+  background-color: #ffffff33;
+  border: 1px solid #ffffff;
+  border-radius: 8px;
+  width: 180px;
+  list-style-type: none;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.team-card:hover {
+  transform: scale(1.05);
+}
+
+.team-link {
+  text-decoration: none;
+  color: white;
+  display: block;
+  padding: 16px;
+}
+
+.team-logo {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+
+.team-name {
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: bold;
+}
+.link {
+  display: flex;
+  background-color: #ffffff;
+}
